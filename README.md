@@ -11,10 +11,10 @@
 
 <!-- Social Links -->
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="[lokesh-mondal](https://www.linkedin.com/in/lokesh-mondal/)">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:lokeshmondal340@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="YOUR_LEETCODE_URL">
@@ -53,13 +53,13 @@ I'm a Computer Science and Engineering undergraduate passionate about building i
 ### Developer Tools
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode"/>
 
-## 🚀 Featured Projects
+<!-- ## 🚀 Featured Projects
 
 | Project | Description |
 |---------|-------------|
 | **InsightAI** | RAG-based document and YouTube assistant with contextual citations |
 | **PrepGen AI** | Generative AI-powered learning and study workspace |
-| **AssistFlow** | AI-powered multi-tenant customer support platform |
+| **AssistFlow** | AI-powered multi-tenant customer support platform | -->
 
 <!-- ## 📊 GitHub Analytics
 
